@@ -2,6 +2,8 @@
 
 **Deutsch**
 
+- [Installation](https://github.com/FrankMudhenn/postfuchs/wiki/Installation-mit-Docker)
+- [HTTPS im Heimnetz](https://github.com/FrankMudhenn/postfuchs/wiki/HTTPS-im-Heimnetz)
 - [Erste Schritte](https://github.com/FrankMudhenn/postfuchs/wiki/Erste-Schritte)
 - [Scannen](https://github.com/FrankMudhenn/postfuchs/wiki/Briefe-und-Scanner)
 - [Ablage](https://github.com/FrankMudhenn/postfuchs/wiki/Ablage)
@@ -17,6 +19,8 @@
 
 **English**
 
+- [Installation](https://github.com/FrankMudhenn/postfuchs/wiki/Installing-with-Docker)
+- [HTTPS at home](https://github.com/FrankMudhenn/postfuchs/wiki/HTTPS-at-home)
 - [Getting started](https://github.com/FrankMudhenn/postfuchs/wiki/Getting-started)
 - [Scanning](https://github.com/FrankMudhenn/postfuchs/wiki/Letters-and-scanners)
 - [Archive](https://github.com/FrankMudhenn/postfuchs/wiki/Archive)

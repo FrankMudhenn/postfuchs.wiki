@@ -6,6 +6,8 @@
 
 | Deutsch | English |
 | --- | --- |
+| [PostFuchs mit Docker installieren](https://github.com/FrankMudhenn/postfuchs/wiki/Installation-mit-Docker) | [Install PostFuchs with Docker](https://github.com/FrankMudhenn/postfuchs/wiki/Installing-with-Docker) |
+| [HTTPS im Heimnetz einrichten](https://github.com/FrankMudhenn/postfuchs/wiki/HTTPS-im-Heimnetz) | [Set up HTTPS at home](https://github.com/FrankMudhenn/postfuchs/wiki/HTTPS-at-home) |
 | [Das erste Konto anlegen und einen Brief ausprobieren](https://github.com/FrankMudhenn/postfuchs/wiki/Erste-Schritte) | [Create your first account and try a letter](https://github.com/FrankMudhenn/postfuchs/wiki/Getting-started) |
 | [PDFs, Fotos und Scans einlesen](https://github.com/FrankMudhenn/postfuchs/wiki/Briefe-und-Scanner) | [Upload PDFs, photos and scans](https://github.com/FrankMudhenn/postfuchs/wiki/Letters-and-scanners) |
 | [Briefe suchen, zuordnen und zurückholen](https://github.com/FrankMudhenn/postfuchs/wiki/Ablage) | [Find, file and recover letters](https://github.com/FrankMudhenn/postfuchs/wiki/Archive) |
